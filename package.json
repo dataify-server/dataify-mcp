@@ -1,0 +1,39 @@
+{
+  "name": "@dataify/dataify-mcp",
+  "version": "1.0.0",
+  "description": "Dataify MCP server for web unlocker, SERP, and scraper builder tools.",
+  "type": "module",
+  "bin": {
+    "dataify-mcp": "./server.js"
+  },
+  "exports": "./server.js",
+  "files": [
+    "server.js",
+    "src"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check src/dataify-client.js && node --check src/tool-selection.js && node --check src/tools.js && node --check src/tool-definitions.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "dataify",
+    "mcp",
+    "model-context-protocol",
+    "scraping",
+    "serp"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "mcpName": "io.github.dataify/dataify-mcp",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.10.2",
+    "fastmcp": "^1.27.7",
+    "zod": "^3.24.2"
+  },
+  "overrides": {
+    "@modelcontextprotocol/sdk": "1.10.2"
+  }
+}
